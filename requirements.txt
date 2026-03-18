@@ -1,0 +1,17 @@
+mcp
+langchain-mcp-adapters
+langchain
+langchain-community
+langgraph
+chromadb
+sentence-transformers
+langchain-text-splitters
+requests
+python-dotenv
+streamlit
+pydantic
+tqdm
+duckduckgo-search
+langchain-groq
+plotly
+openpyxl

@@ -1,0 +1,1342 @@
+{
+  "page": 1,
+  "header": {
+    "form_identifier": {
+      "value": "ACORD\u00ae",
+      "confidence_score": 83,
+      "bounding_box": {
+        "width": 0.10949892550706863,
+        "height": 0.016113685443997383,
+        "left": 0.030368734151124954,
+        "top": 0.04049213230609894
+      },
+      "line": 1
+    },
+    "form_title": {
+      "value": "COMMERCIAL INSURANCE APPLICATION",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.4503624141216278,
+        "height": 0.013389447703957558,
+        "left": 0.26308831572532654,
+        "top": 0.03450828418135643
+      },
+      "line": 2
+    },
+    "applicant_information_section_label": {
+      "value": "APPLICANT INFORMATION SECTION",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.29657310247421265,
+        "height": 0.010131988674402237,
+        "left": 0.33921998739242554,
+        "top": 0.05330434814095497
+      },
+      "line": 4
+    },
+    "date_mm_dd_yyyy": {
+      "value": "23-08-2022",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.08671419322490692,
+        "height": 0.01011195033788681,
+        "left": 0.8498767614364624,
+        "top": 0.05336947366595268
+      },
+      "line": 5
+    }
+  },
+  "producer_information": {
+    "producer_name": {
+      "value": "ABCD",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.04756312444806099,
+        "height": 0.010255128145217896,
+        "left": 0.1091117411851883,
+        "top": 0.07873743027448654
+      },
+      "line": 9
+    },
+    "producer_code": {
+      "value": "CODE: A123",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.08543402701616287,
+        "height": 0.010522782802581787,
+        "left": 0.035433780401945114,
+        "top": 0.23072628676891327
+      },
+      "line": 41
+    },
+    "carrier_name": {
+      "value": "XYZ",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.03339560329914093,
+        "height": 0.010361416265368462,
+        "left": 0.5664820075035095,
+        "top": 0.07776335626840591
+      },
+      "line": 10
+    },
+    "naic_code": {
+      "value": "6",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.009286254644393921,
+        "height": 0.010295471176505089,
+        "left": 0.9072756767272949,
+        "top": 0.08364621549844742
+      },
+      "line": 11
+    },
+    "company_name": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "policy_or_program_name": {
+      "value": "Hello",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.037495050579309464,
+        "height": 0.010335576720535755,
+        "left": 0.712303876876831,
+        "top": 0.10813403129577637
+      },
+      "line": 14
+    },
+    "program_code": {
+      "value": "123",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.026182014495134354,
+        "height": 0.010142197832465172,
+        "left": 0.8868445754051208,
+        "top": 0.11392243951559067
+      },
+      "line": 15
+    },
+    "producer_contact_name": {
+      "value": "Wick",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.03722604736685753,
+        "height": 0.010300871916115284,
+        "left": 0.09683985263109207,
+        "top": 0.1544695645570755
+      },
+      "line": 20
+    },
+    "policy_number": {
+      "value": "0123456789",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.09464412182569504,
+        "height": 0.010314540937542915,
+        "left": 0.6038604974746704,
+        "top": 0.14046204090118408
+      },
+      "line": 17
+    },
+    "underwriter_name": {
+      "value": "John",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.036309242248535156,
+        "height": 0.010033397935330868,
+        "left": 0.5910909175872803,
+        "top": 0.1709165871143341
+      },
+      "line": 24
+    },
+    "underwriter_office": {
+      "value": "Chicago",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.0620553195476532,
+        "height": 0.01299446914345026,
+        "left": 0.7729631662368774,
+        "top": 0.17244353890419006
+      },
+      "line": 26
+    },
+    "producer_phone_number": {
+      "value": "0987654321",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.09202791750431061,
+        "height": 0.010148035362362862,
+        "left": 0.10999052971601486,
+        "top": 0.17176829278469086
+      },
+      "line": 24
+    },
+    "producer_fax_number": {
+      "value": "6544233989",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.09025052934885025,
+        "height": 0.009716320782899857,
+        "left": 0.11648949235677719,
+        "top": 0.1955435872077942
+      },
+      "line": 29
+    },
+    "producer_email": {
+      "value": "hi@hello.com",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.10273577272891998,
+        "height": 0.012917542830109596,
+        "left": 0.10402565449476242,
+        "top": 0.2140604555606842
+      },
+      "line": 32
+    },
+    "producer_subcode": {
+      "value": "SUBCODE: B432",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.09876993298530579,
+        "height": 0.009958530776202679,
+        "left": 0.27080950140953064,
+        "top": 0.23134061694145203
+      },
+      "line": 42
+    },
+    "agency_customer_id": {
+      "value": "AGENCY CUSTOMER ID: 6789123",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.1940532773733139,
+        "height": 0.01000212226063013,
+        "left": 0.03525204211473465,
+        "top": 0.24655456840991974
+      },
+      "line": 45
+    }
+  },
+  "transaction_status": {
+    "quote": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.03410873934626579,
+        "height": 0.006103739608079195,
+        "left": 0.647280752658844,
+        "top": 0.19428211450576782
+      },
+      "line": 30
+    },
+    "issue": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.06726789474487305,
+        "height": 0.006244844291359186,
+        "left": 0.7763933539390564,
+        "top": 0.19422189891338348
+      },
+      "line": 31
+    },
+    "rewrite": {
+      "checked": false,
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "renew": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.03651872277259827,
+        "height": 0.006143981125205755,
+        "left": 0.8998417854309082,
+        "top": 0.19426043331623077
+      },
+      "line": 32
+    },
+    "bound": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.17731823027133942,
+        "height": 0.0077491141855716705,
+        "left": 0.6472787857055664,
+        "top": 0.20878966152668
+      },
+      "line": 36
+    },
+    "change_date": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "change_time": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    }
+  },
+  "notice_regarding_cancellation": {
+    "statement": {
+      "value": "NOTICE REGARDING CANCELLATION APPLICABLE IN SOUTH CAROLINA: THE INSURER CAN CANCEL THIS POLICY FOR WHICH YOU ARE",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.879820704460144,
+        "height": 0.008229617029428482,
+        "left": 0.059940870851278305,
+        "top": 0.27515244483947754
+      },
+      "line": 46
+    }
+  },
+  "lines_of_business": {
+    "boiler_and_machinery": {
+      "premium": {
+        "value": "234",
+        "confidence_score": 95,
+        "bounding_box": {
+          "width": 0.027512583881616592,
+          "height": 0.009981186129152775,
+          "left": 0.2638096213340759,
+          "top": 0.3516312539577484
+        },
+        "line": 61
+      }
+    },
+    "business_auto": {
+      "premium": {
+        "value": "$ 129",
+        "confidence_score": 94,
+        "bounding_box": {
+          "width": 0.0449962317943573,
+          "height": 0.010097342543303967,
+          "left": 0.247096449136734,
+          "top": 0.36765503883361816
+        },
+        "line": 67
+      }
+    },
+    "business_owners": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005122610367834568,
+          "height": 0.006755713373422623,
+          "left": 0.24716244637966156,
+          "top": 0.38304001092910767
+        },
+        "line": 77
+      }
+    },
+    "commercial_general_liability": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005226601846516132,
+          "height": 0.0068847681395709515,
+          "left": 0.2471194565296173,
+          "top": 0.398080974817276
+        },
+        "line": 87
+      }
+    },
+    "commercial_inland_marine": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005158682353794575,
+          "height": 0.006837701890617609,
+          "left": 0.24712611734867096,
+          "top": 0.41328513622283936
+        },
+        "line": 97
+      }
+    },
+    "commercial_property": {
+      "premium": {
+        "value": "$ 5679",
+        "confidence_score": 95,
+        "bounding_box": {
+          "width": 0.05569305643439293,
+          "height": 0.010350389406085014,
+          "left": 0.24748338758945465,
+          "top": 0.4282677471637726
+        },
+        "line": 107
+      }
+    },
+    "crime": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005122483242303133,
+          "height": 0.006817424204200506,
+          "left": 0.2471349984407425,
+          "top": 0.44344964623451233
+        },
+        "line": 117
+      }
+    },
+    "cyber_and_privacy": {
+      "premium": {
+        "value": "$ 8678",
+        "confidence_score": 97,
+        "bounding_box": {
+          "width": 0.05899627506732941,
+          "height": 0.010216696187853813,
+          "left": 0.564676821231842,
+          "top": 0.35256052017211914
+        },
+        "line": 63
+      }
+    },
+    "fiduciary_liability": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.0053001893684268,
+          "height": 0.00665304996073246,
+          "left": 0.5646512508392334,
+          "top": 0.36781418323516846
+        },
+        "line": 70
+      }
+    },
+    "garage_and_dealers": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005336015485227108,
+          "height": 0.006624638568609953,
+          "left": 0.5647212266921997,
+          "top": 0.3830060064792633
+        },
+        "line": 80
+      }
+    },
+    "liquor_liability": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005209199618548155,
+          "height": 0.006697044242173433,
+          "left": 0.5647512674331665,
+          "top": 0.39813920855522156
+        },
+        "line": 90
+      }
+    },
+    "motor_carrier": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005337123293429613,
+          "height": 0.006641734857112169,
+          "left": 0.5647050142288208,
+          "top": 0.4133373498916626
+        },
+        "line": 100
+      }
+    },
+    "truckers": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.005074526648968458,
+          "height": 0.006683920510113239,
+          "left": 0.5648000836372375,
+          "top": 0.42839252948760986
+        },
+        "line": 110
+      }
+    },
+    "umbrella": {
+      "premium": {
+        "value": "$",
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.0050217751413583755,
+          "height": 0.006551003083586693,
+          "left": 0.5648086071014404,
+          "top": 0.4435260593891144
+        },
+        "line": 120
+      }
+    },
+    "yacht": {
+      "premium": {
+        "value": "$ 5678",
+        "confidence_score": 96,
+        "bounding_box": {
+          "width": 0.055798061192035675,
+          "height": 0.010281911119818687,
+          "left": 0.876497209072113,
+          "top": 0.3515399396419525
+        },
+        "line": 65
+      }
+    }
+  },
+  "attachments": {
+    "accounts_receivable_or_valuable_papers_glass_and_sign_section": {
+      "checked": false,
+      "confidence_score": 99,
+      "bounding_box": {
+        "width": 0.21979674696922302,
+        "height": 0.006468262057751417,
+        "left": 0.058519911020994186,
+        "top": 0.481280654668808
+      },
+      "line": 127
+    },
+    "statement_or_schedule_of_values": {
+      "checked": false,
+      "confidence_score": 99,
+      "bounding_box": {
+        "width": 0.17772455513477325,
+        "height": 0.006445900537073612,
+        "left": 0.6884573698043823,
+        "top": 0.481356680393219
+      },
+      "line": 129
+    },
+    "additional_interest_schedule": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.1660948544740677,
+        "height": 0.006321061868220568,
+        "left": 0.05847333371639252,
+        "top": 0.496548593044281
+      },
+      "line": 130
+    },
+    "hotel_or_motel_supplement": {
+      "checked": false,
+      "confidence_score": 98,
+      "bounding_box": {
+        "width": 0.1435949057340622,
+        "height": 0.006379585713148117,
+        "left": 0.37661629915237427,
+        "top": 0.49650126695632935
+      },
+      "line": 131
+    },
+    "state_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.16220363974571228,
+        "height": 0.007986263372004032,
+        "left": 0.688261091709137,
+        "top": 0.49639445543289185
+      },
+      "line": 132
+    },
+    "additional_premises_information_schedule": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.23908118903636932,
+        "height": 0.0064325714483857155,
+        "left": 0.058514829725027084,
+        "top": 0.5115459561347961
+      },
+      "line": 133
+    },
+    "installation_or_builders_risk_section": {
+      "checked": false,
+      "confidence_score": 99,
+      "bounding_box": {
+        "width": 0.19800981879234314,
+        "height": 0.006278326269239187,
+        "left": 0.37645918130874634,
+        "top": 0.5116367936134338
+      },
+      "line": 134
+    },
+    "vacant_building_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.15780261158943176,
+        "height": 0.006320099346339703,
+        "left": 0.6876665949821472,
+        "top": 0.5116617679595947
+      },
+      "line": 135
+    },
+    "apartment_building_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.17776329815387726,
+        "height": 0.006349311675876379,
+        "left": 0.0587744414806366,
+        "top": 0.5268567800521851
+      },
+      "line": 136
+    },
+    "international_liability_exposure_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.2510852515697479,
+        "height": 0.006369705777615309,
+        "left": 0.3765634596347809,
+        "top": 0.5267714858055115
+      },
+      "line": 137
+    },
+    "vehicle_schedule": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.0978797972202301,
+        "height": 0.006292358972132206,
+        "left": 0.687992513179779,
+        "top": 0.5268808603286743
+      },
+      "line": 138
+    },
+    "condominium_association_bylaws_for_do_coverage_only": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.22066766023635864,
+        "height": 0.007798336446285248,
+        "left": 0.05887624993920326,
+        "top": 0.5419217348098755
+      },
+      "line": 139
+    },
+    "international_property_exposure_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.26044762134552,
+        "height": 0.006374967750161886,
+        "left": 0.37660855054855347,
+        "top": 0.5418933033943176
+      },
+      "line": 140
+    },
+    "contractors_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.14455930888652802,
+        "height": 0.006248184014111757,
+        "left": 0.05887458845973015,
+        "top": 0.557485044002533
+      },
+      "line": 141
+    },
+    "loss_summary": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.07856156677007675,
+        "height": 0.0061722407117486,
+        "left": 0.3765585124492645,
+        "top": 0.5571829676628113
+      },
+      "line": 142
+    },
+    "coverages_schedule": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.117390938103199,
+        "height": 0.006275621708482504,
+        "left": 0.05899079144001007,
+        "top": 0.5722717642784119
+      },
+      "line": 143
+    },
+    "open_cargo_section": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.11184930056333542,
+        "height": 0.006257686298340559,
+        "left": 0.37669292092323303,
+        "top": 0.5723374485969543
+      },
+      "line": 144
+    },
+    "dealers_section": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.09078583121299744,
+        "height": 0.006130359135568142,
+        "left": 0.05928317457437515,
+        "top": 0.5874773859977722
+      },
+      "line": 145
+    },
+    "premium_payment_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.16390225291252136,
+        "height": 0.006226086989045143,
+        "left": 0.3769194483757019,
+        "top": 0.5875142812728882
+      },
+      "line": 146
+    },
+    "driver_information_schedule": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.16345012187957764,
+        "height": 0.006403808016330004,
+        "left": 0.05915484577417374,
+        "top": 0.6025093197822571
+      },
+      "line": 147
+    },
+    "professional_liability_supplement": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.19187112152576447,
+        "height": 0.006333308760076761,
+        "left": 0.376919150352478,
+        "top": 0.6025534868240356
+      },
+      "line": 148
+    },
+    "electronic_data_processing_section": {
+      "checked": false,
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.205347940325737,
+        "height": 0.006164622493088245,
+        "left": 0.059104740619659424,
+        "top": 0.6180121302604675
+      },
+      "line": 149
+    },
+    "restaurant_or_tavern_supplement": {
+      "checked": false,
+      "confidence_score": 98,
+      "bounding_box": {
+        "width": 0.18335826694965363,
+        "height": 0.006336268037557602,
+        "left": 0.3763011395931244,
+        "top": 0.6179038286209106
+      },
+      "line": 150
+    }
+  },
+  "policy_information": {
+    "proposed_effective_date": {
+      "value": "23-09-2023",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.08672189712524414,
+        "height": 0.010231987573206425,
+        "left": 0.04251256212592125,
+        "top": 0.6716163158416748
+      },
+      "line": 158
+    },
+    "proposed_expiration_date": {
+      "value": "23-09-2024",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.08728877454996109,
+        "height": 0.010224546305835247,
+        "left": 0.15255524218082428,
+        "top": 0.6714925765991211
+      },
+      "line": 159
+    },
+    "billing_plan": {
+      "value": "DIRECT",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.03628747537732124,
+        "height": 0.0059064533561468124,
+        "left": 0.28855186700820923,
+        "top": 0.6750122308731079
+      },
+      "line": 160
+    },
+    "payment_plan": {
+      "value": "plan1",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.03848107531666756,
+        "height": 0.012664560228586197,
+        "left": 0.4228970408439636,
+        "top": 0.6724786758422852
+      },
+      "line": 162
+    },
+    "method_of_payment": {
+      "value": "venmo",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.051310766488313675,
+        "height": 0.007947379723191261,
+        "left": 0.5270273685455322,
+        "top": 0.6751031279563904
+      },
+      "line": 163
+    },
+    "audit": {
+      "value": "No",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.02074280008673668,
+        "height": 0.00992896594107151,
+        "left": 0.6483322978019714,
+        "top": 0.674594521522522
+      },
+      "line": 164
+    },
+    "deposit_premium": {
+      "value": "$ 2345",
+      "confidence_score": 99,
+      "bounding_box": {
+        "width": 0.05962846428155899,
+        "height": 0.011610716581344604,
+        "left": 0.6882002949714661,
+        "top": 0.6709246039390564
+      },
+      "line": 165
+    },
+    "minimum_premium": {
+      "value": "$ 7866",
+      "confidence_score": 92,
+      "bounding_box": {
+        "width": 0.05176563188433647,
+        "height": 0.010147995315492153,
+        "left": 0.782332181930542,
+        "top": 0.6707796454429626
+      },
+      "line": 166
+    },
+    "policy_premium": {
+      "value": "$ 10000",
+      "confidence_score": 98,
+      "bounding_box": {
+        "width": 0.06598720699548721,
+        "height": 0.009937736205756664,
+        "left": 0.8761047124862671,
+        "top": 0.6707792282104492
+      },
+      "line": 167
+    }
+  },
+  "applicant_information": {
+    "first_named_insured_name": {
+      "value": "ZXCV",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.04588719829916954,
+        "height": 0.010035274550318718,
+        "left": 0.05215900391340256,
+        "top": 0.7312667965888977
+      },
+      "line": 175
+    },
+    "mailing_address": {
+      "value": "12-4, ghc colony, ZA",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.15625999867916107,
+        "height": 0.01305786520242691,
+        "left": 0.053306952118873596,
+        "top": 0.7459302544593811
+      },
+      "line": 181
+    },
+    "city_state_zip": {
+      "value": "45676",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.04754803702235222,
+        "height": 0.009909320622682571,
+        "left": 0.05189230293035507,
+        "top": 0.7607939839363098
+      },
+      "line": 183
+    },
+    "gl_code": {
+      "value": "GL09",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.04096614196896553,
+        "height": 0.010448242537677288,
+        "left": 0.5155057907104492,
+        "top": 0.7279458045959473
+      },
+      "line": 176
+    },
+    "sic_code": {
+      "value": "SIC456",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.056125763803720474,
+        "height": 0.010566054843366146,
+        "left": 0.63100665807724,
+        "top": 0.7259515523910522
+      },
+      "line": 177
+    },
+    "naics_code": {
+      "value": "NAICS456",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.0797286406159401,
+        "height": 0.010149344801902771,
+        "left": 0.749774158000946,
+        "top": 0.7282856702804565
+      },
+      "line": 178
+    },
+    "fein_or_soc_sec_number": {
+      "value": "1234567",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.06435944139957428,
+        "height": 0.010364644229412079,
+        "left": 0.8669179677963257,
+        "top": 0.7280384302139282
+      },
+      "line": 179
+    },
+    "dba_name": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "business_phone_number": {
+      "value": "BUSINESS PHONE #: 9078887",
+      "confidence_score": 100,
+      "bounding_box": {
+        "width": 0.1756523698568344,
+        "height": 0.010051092132925987,
+        "left": 0.5061823725700378,
+        "top": 0.7443814277648926
+      },
+      "line": 182
+    },
+    "website_address": {
+      "value": "hihello.com",
+      "confidence_score": 99,
+      "bounding_box": {
+        "width": 0.08572074770927429,
+        "height": 0.010448661632835865,
+        "left": 0.6060987114906311,
+        "top": 0.7646946907043457
+      },
+      "line": 185
+    },
+    "entity_type": {
+      "corporation": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.07242310792207718,
+          "height": 0.005754014011472464,
+          "left": 0.05887038633227348,
+          "top": 0.7924054861068726
+        },
+        "line": 186
+      },
+      "individual": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.054541654884815216,
+          "height": 0.005675482098013163,
+          "left": 0.05915362015366554,
+          "top": 0.807583212852478
+        },
+        "line": 191
+      },
+      "joint_venture": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.07777291536331177,
+          "height": 0.005968761630356312,
+          "left": 0.18228106200695038,
+          "top": 0.7922497391700745
+        },
+        "line": 187
+      },
+      "limited_liability_company": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.01740342751145363,
+          "height": 0.005919264163821936,
+          "left": 0.1827162206172943,
+          "top": 0.8073119521141052
+        },
+        "line": 192
+      },
+      "not_for_profit_organization": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.1077008843421936,
+          "height": 0.0062395925633609295,
+          "left": 0.40613752603530884,
+          "top": 0.792259931564331
+        },
+        "line": 188
+      },
+      "partnership": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.0695098489522934,
+          "height": 0.006179414223879576,
+          "left": 0.40607982873916626,
+          "top": 0.8072475790977478
+        },
+        "line": 194
+      },
+      "subchapter_s_corporation": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.15877369046211243,
+          "height": 0.006168609485030174,
+          "left": 0.5644258856773376,
+          "top": 0.7922599911689758
+        },
+        "line": 189
+      },
+      "trust": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.032838188111782074,
+          "height": 0.005942236166447401,
+          "left": 0.5642526149749756,
+          "top": 0.8075962662696838
+        },
+        "line": 195
+      },
+      "other": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.03429652750492096,
+          "height": 0.005624610930681229,
+          "left": 0.7529303431510925,
+          "top": 0.8078542351722717
+        },
+        "line": 196
+      },
+      "other_description": {
+        "value": "",
+        "confidence_score": 0,
+        "bounding_box": {
+          "width": 0,
+          "height": 0,
+          "left": 0,
+          "top": 0
+        },
+        "line": 0
+      }
+    },
+    "number_of_members": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "number_of_partners": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "number_of_employees": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    }
+  },
+  "other_named_insured": {
+    "name": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "mailing_address": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "city_state_zip": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "gl_code": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "sic_code": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "naics_code": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "fein_or_soc_sec_number": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "business_phone_number": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "website_address": {
+      "value": "",
+      "confidence_score": 0,
+      "bounding_box": {
+        "width": 0,
+        "height": 0,
+        "left": 0,
+        "top": 0
+      },
+      "line": 0
+    },
+    "entity_type": {
+      "corporation": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.0725214034318924,
+          "height": 0.005943008698523045,
+          "left": 0.058796703815460205,
+          "top": 0.8984504342079163
+        },
+        "line": 205
+      },
+      "individual": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.054891329258680344,
+          "height": 0.006087190937250853,
+          "left": 0.059080518782138824,
+          "top": 0.9134586453437805
+        },
+        "line": 210
+      },
+      "joint_venture": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.07785110920667648,
+          "height": 0.005978715606033802,
+          "left": 0.1822100132703781,
+          "top": 0.8983584642410278
+        },
+        "line": 206
+      },
+      "limited_liability_company": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.01755354180932045,
+          "height": 0.0061333877965807915,
+          "left": 0.18269266188144684,
+          "top": 0.9134711623191833
+        },
+        "line": 211
+      },
+      "not_for_profit_organization": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.10772884637117386,
+          "height": 0.006142045836895704,
+          "left": 0.40601757168769836,
+          "top": 0.8984219431877136
+        },
+        "line": 207
+      },
+      "partnership": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.06941498816013336,
+          "height": 0.006228926125913858,
+          "left": 0.405999094247818,
+          "top": 0.9134512543678284
+        },
+        "line": 213
+      },
+      "subchapter_s_corporation": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.15860147774219513,
+          "height": 0.006457233801484108,
+          "left": 0.5646157264709473,
+          "top": 0.8983485698699951
+        },
+        "line": 208
+      },
+      "trust": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.03274025768041611,
+          "height": 0.006206391844898462,
+          "left": 0.5644511580467224,
+          "top": 0.9136009216308594
+        },
+        "line": 214
+      },
+      "other": {
+        "checked": false,
+        "confidence_score": 100,
+        "bounding_box": {
+          "width": 0.03431030362844467,
+          "height": 0.005959607660770416,
+          "left": 0.7528722286224365,
+          "top": 0.9134243130683899
+        },
+        "line": 215
+      },
+      "other_description": {
+        "value": "",
+        "confidence_score": 0,
+        "bounding_box": {
+          "width": 0,
+          "height": 0,
+          "left": 0,
+          "top": 0
+        },
+        "line": 0
+      }
+    }
+  }
+}
